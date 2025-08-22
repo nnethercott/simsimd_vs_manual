@@ -1,0 +1,21 @@
+[package]
+name = "simsimd_vs_manual"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+divan = "0.1.21"
+rand = "0.9.2"
+simsimd = "6.5.1"
+
+[features]
+default = ["nate"]
+nate  = []
+
+[[bin]]
+path = "src/bin/main.rs"
+name = "main"
+
+[[bench]]
+name = "simd"
+harness = false
